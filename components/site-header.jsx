@@ -23,6 +23,7 @@ export default function SiteHeader() {
           <span>{site.name}</span>
         </Link>
         <nav className="nav" aria-label="Primary">
+          <Link href="/" aria-current={pathname === '/' ? 'page' : undefined}>Home</Link>
           {site.nav.map((item) => (
             <Link key={item.href} href={item.href} aria-current={isActive(item.href) ? 'page' : undefined}>
               {item.label}
@@ -40,6 +41,7 @@ export default function SiteHeader() {
         <div className="mobile-nav">
           <div className="container">
             <ul>
+              <li><Link href="/">Home</Link></li>
               {site.nav.map((item) => (
                 <li key={item.href}><Link href={item.href}>{item.label}</Link></li>
               ))}
