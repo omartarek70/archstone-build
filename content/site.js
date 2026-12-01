@@ -42,7 +42,7 @@ const site = {
   pages: {
     home: [
       {
-        type: 'hero',
+        type: 'hero', scene: 'house',
         variant: 'full',
         eyebrow: 'Design & build studio · Cairo',
         title: 'Buildings that hold their ground.',
